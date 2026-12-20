@@ -1,0 +1,17 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price,Total_Sales
+1001,2026-01-03,North,Electronics,Mouse,3.0,500.0,1500.0
+1002,2026-01-04,South,Furniture,Chair,2.0,2500.0,5000.0
+1003,2026-01-05,East,Electronics,Keyboard,4.0,900.0,3600.0
+1004,2026-01-06,West,Stationery,Notebook,10.0,60.0,600.0
+1005,2026-01-07,North,Furniture,Desk,1.0,6500.0,6500.0
+1006,2026-01-08,South,Electronics,Monitor,2.0,8500.0,17000.0
+1007,2026-01-09,East,Stationery,Pen,20.0,15.0,300.0
+1008,2026-01-10,West,Furniture,Chair,3.0,2500.0,7500.0
+1009,2026-01-11,North,Electronics,Mouse,5.0,500.0,2500.0
+1010,2026-01-12,South,Stationery,Notebook,8.0,60.0,480.0
+1011,2026-01-13,East,Furniture,Desk,2.0,6500.0,13000.0
+1012,2026-01-14,West,Electronics,Keyboard,3.0,900.0,2700.0
+1013,2026-01-15,North,Stationery,Pen,3.0,15.0,45.0
+1014,2026-01-16,South,Furniture,Chair,1.0,900.0,900.0
+1015,2026-01-17,East,Electronics,Monitor,1.0,8500.0,8500.0
+1016,2026-01-18,East,Stationery,Notebook,5.0,60.0,300.0

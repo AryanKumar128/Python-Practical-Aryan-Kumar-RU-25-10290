@@ -1,0 +1,65 @@
+[
+    {
+        "ID": "101",
+        "Name": "Aarav",
+        "Branch": "CSE",
+        "Score": 88.0,
+        "Status": "Active"
+    },
+    {
+        "ID": "102",
+        "Name": "Meera",
+        "Branch": "ECE",
+        "Score": 76.0,
+        "Status": "Active"
+    },
+    {
+        "ID": "103",
+        "Name": "Rohan",
+        "Branch": "CSE",
+        "Score": 92.0,
+        "Status": "Active"
+    },
+    {
+        "ID": "105",
+        "Name": "Kabir",
+        "Branch": "ECE",
+        "Score": 81.0,
+        "Status": "Active"
+    },
+    {
+        "ID": "107",
+        "Name": "Arjun",
+        "Branch": "IT",
+        "Score": 95.0,
+        "Status": "Active"
+    },
+    {
+        "ID": "108",
+        "Name": "Sara",
+        "Branch": "ECE",
+        "Score": 72.0,
+        "Status": "Active"
+    },
+    {
+        "ID": "109",
+        "Name": "Dev",
+        "Branch": "CSE",
+        "Score": 84.0,
+        "Status": "Active"
+    },
+    {
+        "ID": "110",
+        "Name": "Anaya",
+        "Branch": "IT",
+        "Score": 90.0,
+        "Status": "Active"
+    },
+    {
+        "ID": "112",
+        "Name": "Tara",
+        "Branch": "CSE",
+        "Score": 79.0,
+        "Status": "Active"
+    }
+]

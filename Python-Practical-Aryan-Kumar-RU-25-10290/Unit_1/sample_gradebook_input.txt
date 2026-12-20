@@ -1,0 +1,14 @@
+Sample run input:
+2
+101
+Aarav
+85
+90
+78
+88
+102
+Meera
+92
+95
+89
+94
